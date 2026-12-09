@@ -176,6 +176,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0231-power-of-two](https://github.com/pranathi1703/leetcode-dsa/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/pranathi1703/leetcode-dsa/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/pranathi1703/leetcode-dsa/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/pranathi1703/leetcode-dsa/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/pranathi1703/leetcode-dsa/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/pranathi1703/leetcode-dsa/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/pranathi1703/leetcode-dsa/tree/main/0372-super-pow/) | Medium |
@@ -484,4 +485,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/pranathi1703/leetcode-dsa/tree/main/0042-trapping-rain-water/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/pranathi1703/leetcode-dsa/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
