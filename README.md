@@ -188,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pranathi1703/leetcode-dsa/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1903-largest-odd-number-in-string](https://github.com/pranathi1703/leetcode-dsa/tree/main/1903-largest-odd-number-in-string/) | Easy |
 | [2235-add-two-integers](https://github.com/pranathi1703/leetcode-dsa/tree/main/2235-add-two-integers/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/pranathi1703/leetcode-dsa/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3345-smallest-divisible-digit-product-i](https://github.com/pranathi1703/leetcode-dsa/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/pranathi1703/leetcode-dsa/tree/main/3360-stone-removal-game/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/pranathi1703/leetcode-dsa/tree/main/3536-maximum-product-of-two-digits/) | Easy |
@@ -210,6 +211,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/pranathi1703/leetcode-dsa/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/pranathi1703/leetcode-dsa/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/pranathi1703/leetcode-dsa/tree/main/0344-reverse-string/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/pranathi1703/leetcode-dsa/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/pranathi1703/leetcode-dsa/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -493,6 +495,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0292-nim-game](https://github.com/pranathi1703/leetcode-dsa/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/pranathi1703/leetcode-dsa/tree/main/0319-bulb-switcher/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/pranathi1703/leetcode-dsa/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
