@@ -145,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/pranathi1703/leetcode-dsa/tree/main/2226-maximum-candies-allocated-to-k-children/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pranathi1703/leetcode-dsa/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/pranathi1703/leetcode-dsa/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/pranathi1703/leetcode-dsa/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 | [3731-find-missing-elements](https://github.com/pranathi1703/leetcode-dsa/tree/main/3731-find-missing-elements/) | Easy |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/pranathi1703/leetcode-dsa/tree/main/3766-minimum-operations-to-make-binary-palindrome/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/pranathi1703/leetcode-dsa/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
@@ -380,6 +381,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1672-richest-customer-wealth](https://github.com/pranathi1703/leetcode-dsa/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/pranathi1703/leetcode-dsa/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pranathi1703/leetcode-dsa/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [3142-check-if-grid-satisfies-conditions](https://github.com/pranathi1703/leetcode-dsa/tree/main/3142-check-if-grid-satisfies-conditions/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
