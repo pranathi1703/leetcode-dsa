@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/pranathi1703/leetcode-dsa/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/pranathi1703/leetcode-dsa/tree/main/0088-merge-sorted-array/) | Easy |
 | [0090-subsets-ii](https://github.com/pranathi1703/leetcode-dsa/tree/main/0090-subsets-ii/) | Medium |
+| [0135-candy](https://github.com/pranathi1703/leetcode-dsa/tree/main/0135-candy/) | Hard |
 | [0137-single-number-ii](https://github.com/pranathi1703/leetcode-dsa/tree/main/0137-single-number-ii/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/pranathi1703/leetcode-dsa/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/pranathi1703/leetcode-dsa/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -365,6 +366,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/pranathi1703/leetcode-dsa/tree/main/0011-container-with-most-water/) | Medium |
+| [0135-candy](https://github.com/pranathi1703/leetcode-dsa/tree/main/0135-candy/) | Hard |
 | [0410-split-array-largest-sum](https://github.com/pranathi1703/leetcode-dsa/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0670-maximum-swap](https://github.com/pranathi1703/leetcode-dsa/tree/main/0670-maximum-swap/) | Medium |
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/pranathi1703/leetcode-dsa/tree/main/1353-maximum-number-of-events-that-can-be-attended/) | Medium |
