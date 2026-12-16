@@ -1,14 +1,11 @@
 class Solution {
     public String restoreString(String s, int[] indices) {
-        int length=s.length();
-        StringBuilder sb=new StringBuilder("");
-         char c[]=new char[length];
-        for(int i=0;i<length;i++){
-
-            c[indices[i]]=s.charAt(i);
-
+        char arr[]=s.toCharArray();
+        char[] ch=new char[s.length()];
+        for(int i=0;i<s.length();i++){
+            int j=indices[i];
+            ch[j]=arr[i];
         }
-        sb.append(c);
-        return sb.toString();
+        return new String(ch);
     }
-}
+}   
