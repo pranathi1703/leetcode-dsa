@@ -1,13 +1,16 @@
 class Solution {
     public boolean checkPerfectNumber(int num) {
-        if(num==1) return false;
-        int ans = 1;
-        for(int n = 2; n <= num/2;n++){
-            if(num % n == 0){
-                ans+=n;
+        if (num <= 1) return false;
+        int sum = 1;
+        for (int i = 2; i <= num / i; i++) {
+            if (num % i == 0) {
+                sum += i;
+                int pair = num / i;
+                if (pair != i) {
+                    sum += pair;
+                }
             }
         }
-        return ans == num;
-
+        return sum == num;
     }
 }
