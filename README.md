@@ -189,6 +189,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0342-power-of-four](https://github.com/pranathi1703/leetcode-dsa/tree/main/0342-power-of-four/) | Easy |
 | [0372-super-pow](https://github.com/pranathi1703/leetcode-dsa/tree/main/0372-super-pow/) | Medium |
 | [0412-fizz-buzz](https://github.com/pranathi1703/leetcode-dsa/tree/main/0412-fizz-buzz/) | Easy |
+| [0507-perfect-number](https://github.com/pranathi1703/leetcode-dsa/tree/main/0507-perfect-number/) | Easy |
 | [0670-maximum-swap](https://github.com/pranathi1703/leetcode-dsa/tree/main/0670-maximum-swap/) | Medium |
 | [0877-stone-game](https://github.com/pranathi1703/leetcode-dsa/tree/main/0877-stone-game/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/pranathi1703/leetcode-dsa/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
