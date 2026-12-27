@@ -1,10 +1,13 @@
 class Solution {
     public String trafficSignal(int timer) {
-        String ans = "Invalid";
-        if(timer == 0) ans = "Green";
-        if(timer == 30) ans = "Orange";
-        if(timer > 30 && timer<=90) ans = "Red";
-
-        return ans; 
+        if (timer == 0) {
+            return "Green";
+        } else if (timer == 30) {
+            return "Orange";
+        } else if (timer > 30 && timer <= 90) {
+            return "Red";
+        } else {
+            return "Invalid";
+        }
     }
 }
